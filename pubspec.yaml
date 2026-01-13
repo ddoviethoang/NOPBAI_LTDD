@@ -1,0 +1,32 @@
+name: doviethoang_2011061534
+description: A barbershop booking app with AI hairstyle suggestions
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1  # Quản lý state (AuthProvider, BookingProvider, role User/Barber/Shop)
+  image_picker: ^1.0.5   # Chon ảnh từ camera / gallery (ảnh tóc, AI hairstyle)
+  shared_preferences: ^2.2.2    # Lưu dữ liệu local:
+  intl: ^0.19.0  # Format ngày giờ
+  flutter_local_notifications: ^19.5.0     # Gửi thông báo local:
+  permission_handler: ^11.1.0    # Xin quyền hệ thống:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
