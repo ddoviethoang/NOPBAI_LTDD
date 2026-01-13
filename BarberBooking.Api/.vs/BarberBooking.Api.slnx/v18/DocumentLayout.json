@@ -1,0 +1,398 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BarberBooking.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\models\\barber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\models\\barber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\models\\barbershop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\models\\barbershop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\dtos\\barbershopdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\dtos\\barbershopdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\controllers\\barberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\controllers\\barberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\dtos\\barberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\dtos\\barberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\dtos\\barberprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\dtos\\barberprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\controllers\\barbershopscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\controllers\\barbershopscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\repository\\iservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\repository\\iservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\repository\\efservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\repository\\efservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\barberbooking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\barberbooking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|d:\\barberbooking.api\\barberbooking.api\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480372A-0C8B-250C-FE76-389F35F90D4E}|BarberBooking.Api\\BarberBooking.Api.csproj|solutionrelative:barberbooking.api\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BarbershopDto.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\BarbershopDto.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\DTOs\\BarbershopDto.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\BarbershopDto.cs",
+              "RelativeToolTip": "BarberBooking.Api\\DTOs\\BarbershopDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T01:25:22.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T04:35:08.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\DTOs\\RegisterRequestDto.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\RegisterRequestDto.cs",
+              "RelativeToolTip": "BarberBooking.Api\\DTOs\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:14:14.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Barbershop.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Barbershop.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Models\\Barbershop.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Barbershop.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Models\\Barbershop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T12:03:06.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Barber.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Barber.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Models\\Barber.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Barber.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Models\\Barber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T13:01:06.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Models\\User.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\User.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:14:11.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Models\\Booking.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Booking.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Models\\Booking.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T04:38:39.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BarbersController.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\BarbersController.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Controllers\\BarbersController.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\BarbersController.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Controllers\\BarbersController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAqwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T13:02:18.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BarberDto.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\BarberDto.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\DTOs\\BarberDto.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\BarberDto.cs",
+              "RelativeToolTip": "BarberBooking.Api\\DTOs\\BarberDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T01:25:03.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BarbershopsController.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\BarbershopsController.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Controllers\\BarbershopsController.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\BarbershopsController.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Controllers\\BarbershopsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T12:03:35.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BarberProfileDto.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\BarberProfileDto.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\DTOs\\BarberProfileDto.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\BarberProfileDto.cs",
+              "RelativeToolTip": "BarberBooking.Api\\DTOs\\BarberProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T14:04:23.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T04:38:50.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Controllers\\BookingsController.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowJQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T04:39:21.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IServiceRepository.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Repository\\IServiceRepository.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Repository\\IServiceRepository.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Repository\\IServiceRepository.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Repository\\IServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T08:19:14.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EFServiceRepository.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Repository\\EFServiceRepository.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Repository\\EFServiceRepository.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Repository\\EFServiceRepository.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Repository\\EFServiceRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T08:19:54.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Controllers\\ServicesController.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Controllers\\ServicesController.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Controllers\\ServicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T12:04:33.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "BarberBooking.Api\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:14:13.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Program.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Program.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T04:41:53.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\WeatherForecast.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "BarberBooking.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T08:20:32.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BarberBooking.Api.csproj",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\BarberBooking.Api.csproj",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\BarberBooking.Api.csproj",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\BarberBooking.Api.csproj",
+              "RelativeToolTip": "BarberBooking.Api\\BarberBooking.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-01T08:18:31.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Models\\Service.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\Service.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Models\\Service.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T08:17:01.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "BarberBooking.Api\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\BarberBooking.Api\\BarberBooking.Api\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "BarberBooking.Api\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:14:09.945Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
